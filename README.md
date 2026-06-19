@@ -1,2 +1,19 @@
-# CodeAlpha_Iris_Flower_Classification
-Iris Flower Classification using Machine Learning and Random Forest
+# Iris Flower Classification
+
+## Project Overview
+This project uses Machine Learning to classify Iris flowers into:
+- Setosa
+- Versicolor
+- Virginica
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+
+## Machine Learning Algorithm
+Random Forest Classifier
+
